@@ -1,0 +1,6 @@
+case,prerequisite,action_to_check,expected_evidence
+joiner,Synchronized identity without AWS account assignment,Request access to the investigation account,No assigned permission set for that account
+assigned-reader,Assigned investigation permission set and Entra authentication requirement satisfied,Read a permitted evidence resource,Successful read attributed to a scoped role session
+restricted-reader,Same investigation permission set,Request a containment change outside the read grant,Denied change with an attributable decision
+mover,Privileged entitlement removed while an earlier AWS session may exist,Compare a new role request with the existing session,New entitlement absent after propagation and existing session assessed separately
+leaver,User disabled and AWS assignments removed,Check new authentication and outstanding AWS sessions,Future access blocked after propagation and outstanding role expiry or revocation recorded

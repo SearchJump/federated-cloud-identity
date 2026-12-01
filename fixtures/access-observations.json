@@ -1,0 +1,45 @@
+[
+  {
+    "case": "joiner",
+    "at": "2026-01-12T09:00:00Z",
+    "source": "synthetic",
+    "observation": {
+      "new_role_available": false
+    }
+  },
+  {
+    "case": "assigned-reader",
+    "at": "2026-01-12T09:05:00Z",
+    "source": "synthetic",
+    "observation": {
+      "evidence_read": "allowed",
+      "role_session": "training-reader-01"
+    }
+  },
+  {
+    "case": "restricted-reader",
+    "at": "2026-01-12T09:07:00Z",
+    "source": "synthetic",
+    "observation": {
+      "containment_change": "denied"
+    }
+  },
+  {
+    "case": "mover",
+    "at": "2026-01-12T09:15:00Z",
+    "source": "synthetic",
+    "observation": {
+      "new_role_available": false,
+      "existing_session": "active_until_expiry"
+    }
+  },
+  {
+    "case": "leaver",
+    "at": "2026-01-12T10:00:00Z",
+    "source": "synthetic",
+    "observation": {
+      "new_sign_in": "blocked",
+      "existing_session": "expired"
+    }
+  }
+]

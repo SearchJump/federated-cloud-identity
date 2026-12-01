@@ -12,3 +12,9 @@
 [Access review matrix](access-review.csv) contains five synthetic acceptance cases. Record the actual Entra sign-in, assignment propagation time, AWS session issue time and expiry when validating the design in a tenant. The CSV describes expected observations.
 
 **References** · [IAM Identity Center authentication sessions](https://docs.aws.amazon.com/singlesignon/latest/userguide/authconcept.html) · [Permission set properties](https://docs.aws.amazon.com/singlesignon/latest/userguide/permproperties.html)
+
+## Review packet
+
+[Example permission-set inline policy](permission-set-policy.json) allows an investigator to read a known object under a single fictional evidence prefix. It grants no listing or write permissions. Bucket, KMS, and organization policies must be evaluated independently in a real account.
+
+[Timestamped synthetic observations](fixtures/access-observations.json) illustrate all five cases in the matrix. New sign-in, new role assignment, and already-issued sessions are distinct observations. Run `python -m unittest discover -v` to check the fixture coverage and example policy. For a tenant review, capture observed UTC time, Entra sign-in event reference, account assignment, active session expiry or revocation evidence, and reviewer outcome. The fixture does not establish a live revocation time.
